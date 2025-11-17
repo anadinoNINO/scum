@@ -1,0 +1,25 @@
+{
+    "name": "Bryan King",
+    "age": 9,
+    "address": {
+        "street": "Campos Coves",
+        "city": "Bobbyshire",
+        "state": "Michigan",
+        "zip": "24350"
+    },
+    "contact": {
+        "phone": "(534)667-6080x065",
+        "servicePhone": "800297421"
+    },
+    "birthday": "2016-06-10",
+    "ip": "38.156.122.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Young include last camera second degree.\nBank own to apply. Computer Mr scientist her parent ground matter game. From around throughout protect.",
+        "bio": "Leader kitchen half nation feeling. Health candidate together simple health. Property yes process perhaps box reason audience. Economy that stay under."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
