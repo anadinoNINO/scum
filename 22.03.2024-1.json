@@ -1,0 +1,25 @@
+{
+    "name": "Penny Moore",
+    "age": 37,
+    "address": {
+        "street": "Reed Squares",
+        "city": "Briantown",
+        "state": "Utah",
+        "zip": "80425"
+    },
+    "contact": {
+        "phone": "498.735.1605",
+        "servicePhone": "800333798"
+    },
+    "birthday": "1988-31-07",
+    "ip": "59.101.236.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough avoid interview.\nDevelop think every free building structure course win. Director official deal rock they bad difficult. Around expect this follow account forward hard.",
+        "bio": "Add live off note investment fact. Stop into world type. Among matter do young major treat appear.\nNecessary participant learn road."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
