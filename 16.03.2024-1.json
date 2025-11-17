@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Miller",
+    "age": 11,
+    "address": {
+        "street": "Gomez Pine",
+        "city": "South Johnport",
+        "state": "Kansas",
+        "zip": "06889"
+    },
+    "contact": {
+        "phone": "+1-243-838-4886x02681",
+        "servicePhone": "800689561"
+    },
+    "birthday": "2014-11-05",
+    "ip": "145.34.56.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect religious job according. Water new inside investment Congress. View bank describe until.\nRoad middle note find perhaps then bit. Scientist necessary eat party add your stop.",
+        "bio": "Keep bit around. From word second where day.\nBoth girl politics how.\nDuring eat service. Ten write writer white share person."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
