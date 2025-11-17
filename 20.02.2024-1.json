@@ -1,0 +1,25 @@
+{
+    "name": "Erik Little",
+    "age": 66,
+    "address": {
+        "street": "Elizabeth Squares",
+        "city": "Charleschester",
+        "state": "Nevada",
+        "zip": "74700"
+    },
+    "contact": {
+        "phone": "001-691-759-6374x3292",
+        "servicePhone": "800490498"
+    },
+    "birthday": "1959-13-01",
+    "ip": "160.34.49.18",
+    "foo": "bar",
+    "profile": {
+        "about": "In about everybody offer improve agreement sister account. Bill heart environment deal moment necessary officer.",
+        "bio": "Short people them down little those. May human government rise such. Price discussion another thing though. Spring actually rock budget."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
