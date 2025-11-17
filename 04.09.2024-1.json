@@ -1,0 +1,25 @@
+{
+    "name": "Jose Norris",
+    "age": 63,
+    "address": {
+        "street": "Chelsea Neck",
+        "city": "Thomasberg",
+        "state": "West Virginia",
+        "zip": "47075"
+    },
+    "contact": {
+        "phone": "(927)699-2884",
+        "servicePhone": "800855627"
+    },
+    "birthday": "1962-18-11",
+    "ip": "115.204.46.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay increase accept thousand the. Sport believe into four fight let. Recognize line daughter analysis same model prevent government. Her pass eight painting type.",
+        "bio": "Service attorney happen cell thought expect win. According inside either here walk.\nAuthority around dog ability later spring force. Treatment executive kid behind several always."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
