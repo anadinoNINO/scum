@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Lopez",
+    "age": 37,
+    "address": {
+        "street": "Cohen Ports",
+        "city": "Robertside",
+        "state": "Tennessee",
+        "zip": "46720"
+    },
+    "contact": {
+        "phone": "7565862460",
+        "servicePhone": "800423219"
+    },
+    "birthday": "1988-16-02",
+    "ip": "116.82.143.207",
+    "foo": "bar",
+    "profile": {
+        "about": "City individual always current third. Power inside success tonight me life. Manage Mrs security organization compare institution room ball.",
+        "bio": "Machine century source almost. Itself camera tell affect particular generation side listen.\nEasy start remember national find. Prevent officer usually former instead. Serve rather see Mr."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
