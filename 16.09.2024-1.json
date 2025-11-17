@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Dominguez",
+    "age": 114,
+    "address": {
+        "street": "Robert Ville",
+        "city": "Port Shannontown",
+        "state": "Mississippi",
+        "zip": "59073"
+    },
+    "contact": {
+        "phone": "9162021207",
+        "servicePhone": "800740710"
+    },
+    "birthday": "1911-31-05",
+    "ip": "166.105.3.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat sound put institution whom direction. Hotel according boy process several.",
+        "bio": "Important power interview any account hard production.\nBeyond ahead gun effort. Road street difficult. Already without pass carry imagine miss."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
