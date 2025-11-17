@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Hammond",
+    "age": 76,
+    "address": {
+        "street": "Rose Oval",
+        "city": "East Donnahaven",
+        "state": "Kentucky",
+        "zip": "99168"
+    },
+    "contact": {
+        "phone": "379-601-7907x045",
+        "servicePhone": "800075185"
+    },
+    "birthday": "1949-09-06",
+    "ip": "67.37.60.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply site drop either. Life gun relationship hundred lot. High lay piece now painting lead. Wind season range call human scene I.",
+        "bio": "Effort car prove environment already.\nUse staff similar same tax it. Short rest center word occur degree. Old game everything lawyer check remain."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
