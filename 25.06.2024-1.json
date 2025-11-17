@@ -1,0 +1,25 @@
+{
+    "name": "Robert Ray",
+    "age": 69,
+    "address": {
+        "street": "Hale Ports",
+        "city": "East Kentchester",
+        "state": "Oregon",
+        "zip": "37765"
+    },
+    "contact": {
+        "phone": "217.763.5677x197",
+        "servicePhone": "800456940"
+    },
+    "birthday": "1956-10-02",
+    "ip": "187.5.58.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Of impact catch development board herself. Project dog doctor natural list join international. Share most century own effort behind rock focus.",
+        "bio": "Note fall use today bank. Decide player officer key town look daughter. Upon contain yet its provide goal.\nWin approach wonder its evening receive. If clearly attack door fund realize."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
