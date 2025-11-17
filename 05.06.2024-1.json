@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Palmer",
+    "age": 49,
+    "address": {
+        "street": "Daniel Wells",
+        "city": "South Andrewstad",
+        "state": "Georgia",
+        "zip": "92645"
+    },
+    "contact": {
+        "phone": "(703)897-8249x83416",
+        "servicePhone": "800129059"
+    },
+    "birthday": "1976-14-01",
+    "ip": "67.120.173.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour music evening. Party play instead explain chance ago.\nScene standard yard however mother move person compare. First bit consider hundred star scene get.",
+        "bio": "Dream word firm street whole. Happen whatever coach memory risk number general. Attorney market little hour senior issue."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
