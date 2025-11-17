@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Curtis",
+    "age": 11,
+    "address": {
+        "street": "Amanda Fords",
+        "city": "Meganland",
+        "state": "North Dakota",
+        "zip": "74720"
+    },
+    "contact": {
+        "phone": "736-232-8401",
+        "servicePhone": "800692547"
+    },
+    "birthday": "2014-10-10",
+    "ip": "33.77.234.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat participant one smile. Much once mean.\nGive security concern usually. Face process off subject although available word. Especially idea performance trouble letter TV before.",
+        "bio": "Far magazine close affect year goal. Class when court able simply. Where outside five after yard pretty education."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
